@@ -27,3 +27,7 @@ But Siddharth told us to do read mapping again since Tophat2 is old and there ar
 
 **6th December**
 Since HISAT2 was available on Galaxy, I uploaded all the files for each sample, since they are paired ends. We decided to use the default setting for running HISAT2 and I mapped the reads to mus musculus (mm9), as the reference genome. The reads obtained were bam files and bai files, visualised them mapped to the reference genome using UCSC browser.
+
+**7th December**
+Had the presentation today, showed the results. Have docomparison between E15.5 and P29 stage.
+

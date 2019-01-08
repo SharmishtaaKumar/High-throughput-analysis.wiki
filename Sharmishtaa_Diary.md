@@ -35,6 +35,9 @@ Had the presentation today, presented the results of quality control and Read ma
 **10th December**
 Reading up on the different stages of mouse organ development and how the genes in chromosome 12 are varying in different developmental stages.
 
+**14th December**
+We attended the seminar oh how to make a good poster and what needs to be included. Have noted most of the important points to be included.
+
 **5th January**
 We got the results from the HTseq and the DEseq, and the differentially up-regulated and down-regulated genes were sorted in postnatal vs embryonic stage. Gene set enrichment analysis was also carried out.
 

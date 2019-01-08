@@ -23,15 +23,22 @@ The results showed that our read quality score was mostly above 20. Obtained res
 
 Since we have the processed data for the following from Tophat2 and HTseq-count, we decided to parse and directly do differential analysis using DESeq2. Writing script for the same. 
 
-But Siddharth told us to do read mapping again since Tophat2 is old and there are better faster aligners like HISAT2
+But Siddharth told us to do read mapping again since Tophat2 is old and there are better faster aligners like HISAT2.
 
 **6th December**
 Since HISAT2 was available on Galaxy, I uploaded all the files for each sample, since they are paired ends. We decided to use the default setting for running HISAT2 and I mapped the reads to mus musculus (mm9), as the reference genome. The reads obtained were bam files and bai files, visualised them mapped to the reference genome using UCSC browser.
 
 
 **7th December**
-Had the presentation today, showed the results. Have to do comparison between E15.5 and P29 stage and their results for HISAT2. 
+Had the presentation today, presented the results of quality control and Read mapping step we have done so far. Have to do comparison between E15.5 and P29 stage and their results for HISAT2. 
 
 **10th December**
 Reading up on the different stages of mouse organ development and how the genes in chromosome 12 are varying in different developmental stages.
+
+**5th January**
+We got the results from the HTseq and the DEseq, and the differentially up-regulated and down-regulated genes were sorted in postnatal vs embryonic stage. Gene set enrichment analysis was also carried out.
+
+**6,7,8 January**
+We started working on designing the poster and also focus on the biological relevance of the differential expression analysis and gene set enrichment analysis.
+
 

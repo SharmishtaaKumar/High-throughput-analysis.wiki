@@ -42,6 +42,6 @@ We attended the seminar oh how to make a good poster and what needs to be includ
 We got the results from the HTseq and the DEseq, and the differentially up-regulated and down-regulated genes were sorted in postnatal vs embryonic stage. Gene set enrichment analysis was also carried out.
 
 **6-9th January**
-We started working on designing the poster and also focus on the biological relevance of the differential expression analysis and gene set enrichment analysis.
+I started working on designing the poster and also focus on the biological relevance of the differential expression analysis and gene set enrichment analysis.
 
 

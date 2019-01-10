@@ -26,7 +26,7 @@ Since we have the processed data for the following from Tophat2 and HTseq-count,
 But Siddharth told us to do read mapping again since Tophat2 is old and there are better faster aligners like HISAT2.
 
 **6th December**
-Since HISAT2 was available on Galaxy, I uploaded all the files for each sample, since they are paired ends. We decided to use the default setting for running HISAT2 and I mapped the reads to mus musculus (mm9), as the reference genome. The reads obtained were bam files and bai files, visualised them mapped to the reference genome using UCSC browser.
+Since HISAT2 was available on Galaxy, I uploaded all the files for each sample, since they are paired ends. I decided to use the default setting for running HISAT2 and I mapped the reads to mus musculus (mm9), as the reference genome. The reads obtained were bam files and bai files, visualised them mapped to the reference genome using UCSC browser.
 
 
 **7th December**
@@ -38,11 +38,10 @@ Reading up on the different stages of mouse organ development and how the genes 
 **14th December**
 We attended the seminar oh how to make a good poster and what needs to be included. Have noted most of the important points to be included.
 
-**5th January**
-We got the results from the HTseq and the DEseq, and the differentially up-regulated and down-regulated genes were sorted in postnatal vs embryonic stage. Gene set enrichment analysis was also carried out.
+**5-7th January**
+The HTSeq analysis didn't work cause of the annotation files. Hence we decided to use the already available and processed data given to do further analysis. We got the results from the DEseq, and the differentially up-regulated and down-regulated genes were sorted in postnatal vs embryonic stage. Gene set enrichment analysis was also carried out, and we observed that various gene sets were non-directional, i.e. all the genes in the set weren't altered in the same way(either up-regulated or down regulated).
 
-**6-9th January**
-I started working on designing the poster and also focus on the biological relevance of the differential expression analysis and gene set enrichment analysis.
-Added the introduction, method and results to the poster. And I submitted it for printing. 
+**8-9th January**
+I started working on designing the poster and also focus on the biological relevance of the differential expression analysis and gene set enrichment analysis. Added the introduction, method and results to the poster. And I submitted it for printing. 
 
 

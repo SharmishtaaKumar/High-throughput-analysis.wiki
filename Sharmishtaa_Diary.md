@@ -43,5 +43,6 @@ We got the results from the HTseq and the DEseq, and the differentially up-regul
 
 **6-9th January**
 I started working on designing the poster and also focus on the biological relevance of the differential expression analysis and gene set enrichment analysis.
+Added the introduction, method and results to the poster. And I submitted it for printing. 
 
 

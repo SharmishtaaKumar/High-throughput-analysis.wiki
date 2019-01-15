@@ -25,8 +25,14 @@ Since we have the processed data for the following from Tophat2 and HTseq-count,
 
 But Siddharth told us to do read mapping again since Tophat2 is old and there are better faster aligners like HISAT2.
 
-**6th December**
-Since HISAT2 was available on Galaxy, I uploaded all the files for each sample, since they are paired ends. I decided to use the default setting for running HISAT2 and I mapped the reads to mus musculus (mm9), as the reference genome. The reads obtained were bam files and bai files, visualised them mapped to the reference genome using UCSC browser.
+**6th December**Mapping reads to reference genome with HISAT2 (obtaining bam files)
+
+Used the HISAT2 option on galaxy (https://usegalaxy.org/?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fhisat2%2Fhisat2%2F2.1.0%2Bgalaxy3&version=2.1.0%2Bgalaxy3&__identifer=do7f1y782yk )
+Uploaded the files on galaxy, each sample had two Fastq files; since paired end. 
+For each sample, by select in-built reference genome as Mouse:mus musculus:mm9. I chose mm9 since they used the same as reference in the paper, while using Tophat2.
+Selected paired library option, uploaded both the fastq files; corresponding to each sample.
+Rest of the parameters were default, execute. The bam and bai files were downloaded and uploaded on uppmax.
+Each result can be viewed various platforms; reads obtained were bam files and bai files, visualised them mapped to the reference genome using UCSC browser.
 
 
 **7th December**
@@ -39,7 +45,8 @@ Reading up on the different stages of mouse organ development and how the genes 
 We attended the seminar oh how to make a good poster and what needs to be included. Have noted most of the important points to be included.
 
 **5-7th January**
-The HTSeq analysis didn't work cause of the annotation files. Hence we decided to use the already available and processed data given to do further analysis. We got the results from the DEseq, and the differentially up-regulated and down-regulated genes were sorted in postnatal vs embryonic stage. Gene set enrichment analysis was also carried out, and we observed that various gene sets were non-directional, i.e. all the genes in the set weren't altered in the same way(either up-regulated or down regulated).
+The HTSeq analysis, which Vilde were working on, didn't work cause of the annotation files. Hence we decided to use the already available and processed data given to do further analysis. We got the results from the DEseq, and the differentially up-regulated and down-regulated genes were sorted in postnatal vs embryonic stage. The differential expression analysis provided us with an unbiased set of up regulated and down regulated genes. But they were so many genes significantly expressed (FDR=0.05). Hence we decided to carry out gene set enrichment analysis to get an idea about the processes these genes were involved or the pathways.
+Gene set enrichment analysis was also carried out, and we observed that various gene sets were up regulated, down-regulated and non-directional, i.e. all the genes in the set weren't altered in the same way(either up-regulated or down regulated).
 
 **8-9th January**
 I started working on designing the poster and also focus on the biological relevance of the differential expression analysis and gene set enrichment analysis. Added the introduction, method and results to the poster. And I submitted it for printing. 
